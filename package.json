@@ -1,0 +1,38 @@
+{
+  "name": "practicalpromptengineering",
+  "version": "1.0.0",
+  "description": "Discovering best use cases for prompt engineering",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/esteshan/PracticalPromptEngineering.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/esteshan/PracticalPromptEngineering/issues"
+  },
+  "homepage": "https://github.com/esteshan/PracticalPromptEngineering#readme",
+  "dependencies": {
+    "@types/node": "^22.19.1",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "next": "^16.0.1",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@eslint/eslintrc": "^3.3.1",
+    "@typescript-eslint/eslint-plugin": "^8.48.0",
+    "@typescript-eslint/parser": "^8.48.0",
+    "eslint": "^9.39.1",
+    "eslint-config-next": "^16.0.1"
+  }
+}
